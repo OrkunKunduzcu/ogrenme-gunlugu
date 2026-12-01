@@ -3,3 +3,4 @@ Bilgisayar Mühendisliğine Giriş dersi ödevi kapsamında kısa notlar halinde
 ## Notlar
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 01.12.2026 | Markdown tablo | [notlar/markdown-tablo.md](notlar/markdown-tablo.md) |
